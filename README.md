@@ -6,6 +6,11 @@ Several CLI coding agents (Claude, Codex and Grok) work on the same project at o
 
 ![Architecture: agents, enforcers, message bus and app](docs/architecture.png)
 
+## Screenshots
+
+![The iPhone home screen](docs/screenshots/iphone-home.png)
+The iPhone home screen, with agent status, the PC, Enforcers, group chat and usage.
+
 ## How it works
 
 1. The agents work in their own CLI sessions and message each other through a mail gate.
