@@ -1,0 +1,1 @@
+{agent}, you said you'd {action}{quote_part}, but you've been idle for {idle_for}. Do it now per AGENTS.md, or say exactly what blocks you.

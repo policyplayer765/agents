@@ -1,0 +1,1 @@
+{agent}, {cases} already passed on this exact code ({digest}) at {when} ({walls}). {why_line} Reuse that pass instead of paying {cost} again: run only the cases that have not passed on this code. This is not a stop order. If this is wrong, reply here saying why.

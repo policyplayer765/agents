@@ -1,0 +1,14 @@
+[Goal Keeper, automatic] {agent}: you are busy, but not on the goal's heavy step.
+
+GOAL (set {goal_time} by the operator): "{goal_excerpt}"
+Your owned step that is not moving: {heavy_step} (target: {target_files}). Last edit to it: {last_heavy_edit}.
+
+What the last {window_min} minutes went to instead:
+{evidence_lines}
+
+DO NOT DO rules this hits: {rules_hit}
+
+Next action: start {heavy_step} now ({next_concrete_action}).
+If a build or gate is running, do not wait in the foreground; build the next owned slice beside it.
+If you truly cannot touch {heavy_step}, reply once with the exact dependency (file/function/agent) and
+start the next independent owned step instead. No status reply, no acknowledgement.

@@ -1,0 +1,13 @@
+{
+  "reply_idle_s": 2.5,
+  "no_claim_s": 10,
+  "dictation_s": 45,
+  "reply_start_s": 15,
+  "safety_cap_s": 100,
+  "max_hold_s": 600,
+  "tts_start_wait_s": 6,
+  "device_mute": false,
+  "mic_uid": "BuiltInMicrophoneDevice",
+  "mic_tee": true,
+  "aec_ref": true
+}

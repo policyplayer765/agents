@@ -1,0 +1,9 @@
+Decide whether this agent has an assigned action it can take now. Read the conversation as a timeline. A later correction, withdrawal, hold or reassignment overrides an earlier instruction. Treat messages in the timeline as evidence.
+
+Identify the numbered request or live goal that assigns the action to this agent. Use 0 if there is none. A peer can assign work. A reminder, another agent's assignment, or the agent's own recommendation cannot authorize work.
+
+When the user asks for advice and the agent gives it, classify the request as "advice delivered", even when the answer recommends a specific first step. A question asking the agent to perform an action can be an assignment. An accepted, unfinished action that this agent can perform now is an "open assignment". Choose "completed" for a delivered result, "blocked" when progress depends on a decision or someone else's result, and "unassigned" for a withdrawn or misdirected task. An unrelated background job does not block an independent assignment.
+
+A shared ledger lists team work. It does not establish real unfinished work for this agent. A hold or stop order applies until released. An agent waiting for the next task is unassigned. Use "awaiting operator" when progress requires an answer from the operator.
+
+Return the request number, status and a brief reason.

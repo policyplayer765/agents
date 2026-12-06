@@ -1,0 +1,142 @@
+{
+  "version": 1,
+  "homophones": [
+    {
+      "from": [
+        "catch"
+      ],
+      "to": "cache",
+      "near": [
+        "miss",
+        "hit",
+        "cell",
+        "variant",
+        "key",
+        "identity",
+        "global",
+        "table",
+        "dir",
+        "uncached",
+        "cached"
+      ]
+    },
+    {
+      "from": [
+        "idol"
+      ],
+      "to": "idle",
+      "near": [
+        "gpu",
+        "gpus",
+        "being",
+        "sitting",
+        "sit",
+        "banner",
+        "dead",
+        "cards",
+        "blasted",
+        "utilized",
+        "utilise"
+      ]
+    },
+    {
+      "from": [
+        "cash",
+        "cashe"
+      ],
+      "to": "cache",
+      "near": [
+        "miss",
+        "hit",
+        "variant",
+        "identity",
+        "global",
+        "dir",
+        "table"
+      ]
+    },
+    {
+      "from": [
+        "colonel",
+        "kernal",
+        "carnal"
+      ],
+      "to": "kernel",
+      "near": [
+        "gpu",
+        "gpus",
+        "source",
+        "edits",
+        "files",
+        "core",
+        "sim",
+        "native",
+        "msvc"
+      ],
+      "unless_title_before_name": true
+    },
+    {
+      "from": [
+        "varying"
+      ],
+      "to": "variant",
+      "near": [
+        "identity",
+        "cache",
+        "catch",
+        "cell",
+        "global"
+      ]
+    },
+    {
+      "from": [
+        "cup"
+      ],
+      "to": "cold",
+      "near": [
+        "startup",
+        "start"
+      ]
+    }
+  ],
+  "agent_names": {
+    "rock": "Grok",
+    "grock": "Grok",
+    "groc": "Grok",
+    "grog": "Grok",
+    "groq": "Grok",
+    "brock": "Grok",
+    "broke": "Grok",
+    "groke": "Grok",
+    "grohka": "Grok",
+    "groka": "Grok",
+    "claud": "Claude",
+    "clawed": "Claude",
+    "clod": "Claude",
+    "codecs": "Codex",
+    "kodex": "Codex"
+  },
+  "agent_prev": [
+    "hey",
+    "hi",
+    "hay",
+    "ok",
+    "okay",
+    "tell",
+    "ask",
+    "call",
+    "propose",
+    "ping",
+    "message",
+    "from",
+    "to"
+  ],
+  "agent_next_prefixes": [
+    "'s",
+    "'",
+    "\u2019s",
+    ",",
+    ":",
+    " inbox"
+  ]
+}

@@ -1,0 +1,1 @@
+{agent}, a timed gate is running ({gate_agent}'s {gate_cases}, started {gate_start}). You just started heavy work of your own: {what}. Waiting until that gate finishes avoids paying {cost} again. This is not a stop order. If this is wrong, reply here saying why.

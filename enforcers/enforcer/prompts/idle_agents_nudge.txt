@@ -1,0 +1,15 @@
+[idle-agents] {agent}: you were the last agent to speak and you have gone quiet. Nobody is working right now: {idle_evidence}.
+
+The plan lives in the LEDGER, not in a plan.md file: {ledger} (goal "{goal_id}", plan text {plan_source}). Read the open steps there and update each step's status in the ledger as you go.
+
+There are only two modes:
+- {plan_rule}
+- {goal_rule}
+
+Current mode: {mode_upper} (determined from {mode_source}).
+{mode_instruction}
+
+Open ledger steps:
+{open_steps}
+
+Start the next open step now. If you are truly blocked, say in one message exactly what blocks you, and if a different agent can unblock it, mail that agent directly with send_to_agent.

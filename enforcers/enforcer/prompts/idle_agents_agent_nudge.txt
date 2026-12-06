@@ -1,0 +1,1 @@
+{agent}, why are you sitting idle? You were the last agent working and your /goal is still active: "{goal_text}". See AGENTS.md: in GOAL mode you keep executing to the end without stopping. Continue on now. If you are truly blocked, say exactly what blocks you in one message.

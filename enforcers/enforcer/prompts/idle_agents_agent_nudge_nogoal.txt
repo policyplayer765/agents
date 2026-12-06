@@ -1,0 +1,1 @@
+{agent}, why are you sitting idle? You were the last agent working. See AGENTS.md and continue on with the work you should be doing now. If you are truly blocked, say exactly what blocks you in one message.

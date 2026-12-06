@@ -1,0 +1,1 @@
+UNUSED (2026-11-30): Time Waste no longer sends edit-after-pass warnings. It only flags a re-run of a paid gate.
